@@ -1,4 +1,4 @@
-# Welcome to the hbase-standalone-installation-script wiki!
+# Install Hbase on UBUNTU in standalone mode
 What it is?
 It is a shell script to install Apache Hbase on UBUNTU in standalone mode. This script is tested on UBUNTU 16.04 LTS and works perfectly on the test machine. 
 This shell script is expected to work on any version of UBUNTU.
