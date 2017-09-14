@@ -1,14 +1,14 @@
 # Install Hbase on UBUNTU in standalone mode
-What it is?
+## What it is?
 It is a shell script to install Apache Hbase on UBUNTU in standalone mode. This script is tested on UBUNTU 16.04 LTS and works perfectly on the test machine. 
 This shell script is expected to work on any version of UBUNTU.
 
-Whom it is for?
+## Whom it is for?
 This script is intended for the users who has less to no knowledge about how linux works? and for those who wants to experience how Apache Hbase works without going 
 into the installation part of it. This script automates the tedious installation 
 process of Apache Hbase on UBUNTU.
 
-How to use this script?
+## How to use this script?
 Step 1: Clone this repository. After cloning, you'll have these three files in the directory: install.sh, LICENSE.txt and README.md. 
 
 Step 2: Download the latest version of JDK for Linux and Apache Hbase. After downloading copy these two files to the directory where above three files resides.
@@ -19,6 +19,6 @@ Go to line numbered 48 and replace "jdk-8u112-linux-x64.tar.gz" (without quotes)
 
 Step 4: Fire-up a terminal and get super user access (root access). Navigate to the directory where the above files resides and run the command "sh install.sh" (without quotes). Sit back and relax. Wait for the installation process to complete which usually takes not more than 10 minutes. When the process is complete without any errors use standard Hbase commands to interct with Apache Hbase.
 
-Disclaimer: Author of this script is not responsible for any damage caused to your system from using this script. Use this script at your own risk.
+## Disclaimer: Author of this script is not responsible for any damage caused to your system from using this script. Use this script at your own risk.
 
-Note: If any errors occur or for any query contact from here- http://hibare.in.
+## Note: If any errors occur or for any query contact from here- http://hibare.in.
